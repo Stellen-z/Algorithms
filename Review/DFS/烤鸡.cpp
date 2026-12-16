@@ -4,28 +4,28 @@
 using namespace std;
 
 int n;
-vector<vector<int>> vv;
 vector<int> path;
+vector<vector<int>> vv;
 
 void dfs(int sum)
 {
-	if((int)path.size() == n)
+	if(path.size() == 10)
 	{
 		if(sum == n)
 			vv.push_back(path);
+		
 		return;
 	}
 	
-	for(int i = 1;i <= n;i++)
+	for(int i = 1;i <= 3;i++)
 	{
-		if(sum + (n - (int)path.size()) * i > n) continue;
+		if(sum + (10 - (int)path.size()) * 1 > n) break;		
+		if(sum + (10 - (int)path.size()) * 3 < n) continue;
 		
-		sum += i;
 		path.push_back(i);
 		
-		dfs(sum);
+		dfs(sum + i);
 		
-		sum -= i;
 		path.pop_back();
 	}
 	
@@ -37,16 +37,16 @@ int main()
 	
 	dfs(0);
 	
-	if(vv.size() == 0) cout << 0 << endl;
-	else
+	if((int)vv.size() == 0) cout << 0 << endl;
+	else 
 	{
 		cout << vv.size() << endl;
-		for(auto& e : vv)
+		for(auto& v : vv)
 		{
-			for(auto& v : e)
+			for(auto e : v)
 			{
-				cout << v << " ";
-			}
+				cout << e << " ";
+			}				
 			cout << endl;
 		}
 	}
