@@ -34,3 +34,16 @@ Release/
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
 Basic_Algorithms/High_Precision/Code_Summary/.vscode/tasks.json
+
+# --- AI 助手生成的复习资料与中间产物（不纳入版本库） ---
+# 复习讲义（Word / PDF）
+/Review/DFS/洛谷DFS专题复习讲义*
+# 生成过程中的中间文件与编译产物
+/Review/DFS/luogu_problems.json
+/Review/DFS/problem_statements.txt
+/Review/DFS/_preview.pdf
+/Review/DFS/final_code/
+/Review/DFS/_build/
+/Review/DFS/__pycache__/
+# Windows 文件权限修复脚本的备份与报告
+/Review/dsh-acl-recovery/
